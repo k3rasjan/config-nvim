@@ -107,6 +107,7 @@ vim.lsp.config('basedpyright', {
 -- Configure Svelte
 vim.lsp.config('svelte', {})
 
+
 -- Enable the configured servers
 vim.lsp.enable({
     'lua_ls',
@@ -118,4 +119,5 @@ vim.lsp.enable({
     'tailwindcss',
     'marksman',
     'vtsls',
+    'prolog_ls',
 })
