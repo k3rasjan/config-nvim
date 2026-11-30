@@ -53,16 +53,16 @@ vim.api.nvim_create_autocmd('LspAttach', {
 -- Highlight the symbols the server reports on the current line.
 -- CursorHold only: LspAttach fires before a server's capabilities are known, and
 -- not every server implements textDocument/documentHighlight.
-vim.api.nvim_create_augroup('lsp_document_highlight', { clear = true })
-vim.api.nvim_create_autocmd('CursorHold', {
-    group = 'lsp_document_highlight',
-    callback = vim.lsp.buf.document_highlight,
-})
-vim.api.nvim_create_autocmd('CursorMoved', {
-    group = 'lsp_document_highlight',
-    callback = vim.lsp.buf.clear_references,
-})
-
+-- vim.api.nvim_create_augroup('lsp_document_highlight', { clear = true })
+-- vim.api.nvim_create_autocmd('CursorHold', {
+--     group = 'lsp_document_highlight',
+--     callback = vim.lsp.buf.document_highlight,
+-- })
+-- vim.api.nvim_create_autocmd('CursorMoved', {
+--     group = 'lsp_document_highlight',
+--     callback = vim.lsp.buf.clear_references,
+-- })
+--
 -- Server settings. Keep names in sync with vim.lsp.enable() below and with
 -- ensure_installed in lua/plugins/mason.lua.
 
